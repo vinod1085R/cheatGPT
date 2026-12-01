@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/samyak2403/daily-movies-api/main/movies/cartoons/cartoons.json
